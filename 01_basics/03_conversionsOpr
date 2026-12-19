@@ -1,0 +1,35 @@
+// let score = 33//nnumber
+let scoree = "33abcc"//stringg
+
+
+//console.log( typeof scoree); //ans would be string
+//console.log( typeof (scoree));//ans would be string
+
+
+let valueInNumber = Number(scoree)//ans would be numb
+//console.log(typeof valueInNumber); 
+// typeof is used to check the type
+
+
+//console.log( valueInNumber);
+// //ans is NaN(bcoz input was 33agc) not an numb this is used to check the actual no
+
+let score = null
+let valueInNumberr = Number(score)//ans would be 0
+//console.log( valueInNumberr);
+
+//"33"=33
+//"33abc"=NaN
+//"true"=1 false=0
+//" " = false
+//"sarhasu"=true
+
+let isLoggedIn=1 //giving the no
+let booleanIsLoggedIn = Boolean(isLoggedIn) //making this in boolean to get ans
+//console.log(booleanIsLoggedIn);
+
+let someNumber = 33
+let stringNumber = String(someNumber)
+console.log(stringNumber);
+console.log(typeof stringNumber);
+
