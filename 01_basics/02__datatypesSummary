@@ -1,0 +1,57 @@
+//DATA TYPES
+//KIS Type se data ko memo m rkh jata h and kis ttype se acces kia jata hai it divided into 2 category
+//PRIMITIVE AND NON PRIMITIVE
+
+// PRIMITIVE:call by value;
+// STORES single value,value cant be change itself
+// actual data m change nhi horaa actual data ki copy bnatw ha vha channge hota h
+// 7 TYPES
+// [strings,number,boolean,null,undefined,symbol,bigInt]
+// const score=100
+// const scorev=100.3 //number
+
+// const isLoggedIn=false //boolean
+const outsideTemp=null  //null
+// let userEmail;   //undefined
+// const id= Symbol('1,2,3')
+// const anotherId = Symbol('1,2,3')
+// console.log(id === anotherId); //its false 
+
+const bigNum = 65695241115148565645452
+
+
+
+
+// Reference type :NON PRIMITIVE(Arrays and Objects Functioms )
+// use to work with collection of values or complex str  
+// it can hold refernce to objects 
+// organise data into objects and arrays 
+
+// const heros =["shaktiman","nagraj","foga"]
+// {
+//     name="sarnsh",
+//     age:20,     //curlyy base ke andr sb datatypes hai
+// }
+
+
+// defining functions:
+//  function(){}
+
+//  storing this fn in variable
+//  const myFunction= function(){
+//     console.log("hello wordl")
+//  }
+
+console.log(typeof outsideTemp)
+
+//undefined =undefinedd
+//null = object
+//boolean=boolean
+//obj that does not implement call = object
+//obj that does  implement call = function
+
+
+
+
+// primitive : let age =19;
+// non primitive: let marks=[80,90,87];
