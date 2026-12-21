@@ -42,7 +42,7 @@ const bigNum = 65695241115148565645452
 //     console.log("hello wordl")
 //  }
 
-console.log(typeof outsideTemp)
+//console.log(typeof outsideTemp)
 
 //undefined =undefinedd
 //null = object
@@ -50,8 +50,34 @@ console.log(typeof outsideTemp)
 //obj that does not implement call = object
 //obj that does  implement call = function
 
-
-
-
 // primitive : let age =19;
 // non primitive: let marks=[80,90,87];
+
+//++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+//STACK(primitive type) ,HEAP (non-primitive type)
+
+//Stack and heap are two areas of memory used while a program runs.
+//The stack stores function calls, local variables, and method parameters. It is fast, automatically managed, and memory is released when a function finishes.
+//The heap stores objects and dynamically allocated data. It is larger, can live longer, and is managed manually in languages like C/C++ or by garbage collection in languages like Java, C#, and JavaScript.
+//“Stack is short-lived, structured memory for execution; heap is flexible, longer-lived memory for dynamically created objects.
+
+
+
+// let myYtname= "saransh.com"
+// let anothername = myYtname
+// anothername="sharma"
+// console.log(myYtname);
+// console.log(anothername);
+
+
+let userOne ={
+   email:"user@gmail.com",
+   upi:"user@ybl"
+}
+
+let userTwo = userOne
+userTwo.email = "sarnah@gkai"
+console.log(userOne.email);
+console.log(userTwo.email);
+
+
